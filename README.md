@@ -12,3 +12,9 @@ Play: open `game/index.html` in a desktop browser (no network needed), or
 `node serve.ts` and visit http://localhost:8080. Mouse, or keys 1–8 / Q W E / Space.
 
 Hand in: `mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts`
+
+[![make.fun](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+![rank](https://make.fun/badge/best-card-game-20261218-0000/pandyabtc-source/best-card-game-20261218-0000/rank.svg)
+![reward](https://make.fun/badge/best-card-game-20261218-0000/pandyabtc-source/best-card-game-20261218-0000/reward.svg)
+
+Entered in the make.fun bounty: https://make.fun/bounty/best-card-game-20261218-0000
