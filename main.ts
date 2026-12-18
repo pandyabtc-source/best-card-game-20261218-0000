@@ -22,6 +22,13 @@ import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTE
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
+// Aurora Lantern Duel entrypoint: hand the static game, its screenshots and the
+// dossier to the grader. The lantern lanes, suit skills and AI opponent all live
+// under game/ as plain ES modules, so this file only packages what is beside it.
+const entryName = 'Aurora Lantern Duel';
+const entryTagline = 'Three lantern lanes, four suit skills, one aurora-lit duel.';
+console.log(`packaging ${entryName} — ${entryTagline}`);
+
 mkdirSync(out, { recursive: true });
 cpSync(join(here, 'game'), join(out, 'game'), { recursive: true });
 mkdirSync(join(out, 'screenshots'), { recursive: true });
